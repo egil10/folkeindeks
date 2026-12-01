@@ -1,7 +1,7 @@
 [
   {
-    "slug": "active-biotech",
-    "ticker": "ACTI.ST",
+    "slug": "academedia",
+    "ticker": "ACAD.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -12,8 +12,8 @@
     "bars": 1266
   },
   {
-    "slug": "academedia",
-    "ticker": "ACAD.ST",
+    "slug": "active-biotech",
+    "ticker": "ACTI.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -30,14 +30,14 @@
     "bars": 1266
   },
   {
-    "slug": "aktia-pankki",
-    "ticker": "AKTIA.HE",
+    "slug": "addnode-group-b",
+    "ticker": "ANOD-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "addnode-group-b",
-    "ticker": "ANOD-B.ST",
+    "slug": "aktia-pankki",
+    "ticker": "AKTIA.HE",
     "status": "ok",
     "bars": 1266
   },
@@ -63,7 +63,7 @@
     "slug": "alleima",
     "ticker": "ALLEI.ST",
     "status": "ok",
-    "bars": 1067
+    "bars": 1070
   },
   {
     "slug": "alligator-bioscience",
@@ -99,13 +99,13 @@
     "slug": "alvotech",
     "ticker": "ALVO.IC",
     "status": "ok",
-    "bars": 1103
+    "bars": 1106
   },
   {
     "slug": "amaroq-ltd",
     "ticker": "AMRQ.IC",
     "status": "ok",
-    "bars": 256
+    "bars": 258
   },
   {
     "slug": "ambea",
@@ -129,17 +129,17 @@
     "slug": "apotea",
     "ticker": "APOTEA.ST",
     "status": "ok",
-    "bars": 492
-  },
-  {
-    "slug": "arctic-paper",
-    "ticker": "ARP.ST",
-    "status": "ok",
-    "bars": 1266
+    "bars": 495
   },
   {
     "slug": "aq-group",
     "ticker": "AQ.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "arctic-paper",
+    "ticker": "ARP.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -156,22 +156,22 @@
     "bars": 1266
   },
   {
-    "slug": "asker-healthcare-group",
-    "ticker": "ASKER.ST",
-    "status": "ok",
-    "bars": 419
-  },
-  {
     "slug": "ascelia-pharma",
     "ticker": "ACE.ST",
     "status": "ok",
     "bars": 1266
   },
   {
+    "slug": "asker-healthcare-group",
+    "ticker": "ASKER.ST",
+    "status": "ok",
+    "bars": 422
+  },
+  {
     "slug": "asmodee-group-b",
     "ticker": "ASMDEE-B.ST",
     "status": "ok",
-    "bars": 453
+    "bars": 456
   },
   {
     "slug": "aspo-oyj",
@@ -192,26 +192,26 @@
     "bars": 1266
   },
   {
-    "slug": "autoliv-sdb",
-    "ticker": "ALIV-SDB.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "avanza-bank-holding",
     "ticker": "AZA.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "avarda-bank",
-    "ticker": "AVARDA.ST",
+    "slug": "autoliv-sdb",
+    "ticker": "ALIV-SDB.ST",
     "status": "ok",
     "bars": 1266
   },
   {
     "slug": "axfood",
     "ticker": "AXFO.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "avarda-bank",
+    "ticker": "AVARDA.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -231,23 +231,11 @@
     "slug": "bera",
     "ticker": "BERA.IC",
     "status": "ok",
-    "bars": 1112
+    "bars": 1114
   },
   {
     "slug": "beijer-alma-b",
     "ticker": "BEIA-B.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
-    "slug": "berner-industrier-b",
-    "ticker": "BERNER-B.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
-    "slug": "bergman-beving-b",
-    "ticker": "BERG-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -258,8 +246,26 @@
     "bars": 1266
   },
   {
+    "slug": "bergman-beving-b",
+    "ticker": "BERG-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "berner-industrier-b",
+    "ticker": "BERNER-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
     "slug": "betsson-b",
     "ticker": "BETS-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "billerud",
+    "ticker": "BILL.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -276,12 +282,6 @@
     "bars": 1266
   },
   {
-    "slug": "billerud",
-    "ticker": "BILL.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "bilia-a",
     "ticker": "BILI-A.ST",
     "status": "ok",
@@ -290,6 +290,12 @@
   {
     "slug": "bioarctic-b",
     "ticker": "BIOA-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "bittium-oyj",
+    "ticker": "BITTI.HE",
     "status": "ok",
     "bars": 1266
   },
@@ -306,26 +312,8 @@
     "bars": 1266
   },
   {
-    "slug": "bittium-oyj",
-    "ticker": "BITTI.HE",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
-    "slug": "bonava-b",
-    "ticker": "BONAV-B.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "boozt",
     "ticker": "BOOZT.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
-    "slug": "bonesupport-holding",
-    "ticker": "BONEX.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -336,16 +324,28 @@
     "bars": 1266
   },
   {
-    "slug": "brim",
-    "ticker": "BRIM.IC",
+    "slug": "bonava-b",
+    "ticker": "BONAV-B.ST",
     "status": "ok",
-    "bars": 1253
+    "bars": 1266
+  },
+  {
+    "slug": "bonesupport-holding",
+    "ticker": "BONEX.ST",
+    "status": "ok",
+    "bars": 1266
   },
   {
     "slug": "bts-group-b",
     "ticker": "BTS-B.ST",
     "status": "ok",
     "bars": 1266
+  },
+  {
+    "slug": "brim",
+    "ticker": "BRIM.IC",
+    "status": "ok",
+    "bars": 1253
   },
   {
     "slug": "brdr-a-o-johansen-b",
@@ -360,14 +360,14 @@
     "bars": 1266
   },
   {
-    "slug": "bure-equity",
-    "ticker": "BURE.ST",
+    "slug": "bulten",
+    "ticker": "BULTEN.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "bulten",
-    "ticker": "BULTEN.ST",
+    "slug": "bure-equity",
+    "ticker": "BURE.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -441,7 +441,7 @@
     "slug": "cinclus-pharma-holding",
     "ticker": "CINPHA.ST",
     "status": "ok",
-    "bars": 612
+    "bars": 615
   },
   {
     "slug": "cibus-real-estate",
@@ -450,26 +450,26 @@
     "bars": 1266
   },
   {
-    "slug": "cint-group",
-    "ticker": "CINT",
-    "status": "ok",
-    "bars": 1264
-  },
-  {
     "slug": "citycon-oyj",
     "ticker": "CTY1S.HE",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "cloetta-b",
-    "ticker": "CLA-B.ST",
+    "slug": "cint-group",
+    "ticker": "CINT",
     "status": "ok",
-    "bars": 1266
+    "bars": 1262
   },
   {
     "slug": "clas-ohlson-b",
     "ticker": "CLAS-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "cloetta-b",
+    "ticker": "CLA-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -504,16 +504,16 @@
     "bars": 1261
   },
   {
-    "slug": "demant",
-    "ticker": "DEMANT.CO",
-    "status": "ok",
-    "bars": 1261
-  },
-  {
     "slug": "dedicare-b",
     "ticker": "DEDI.ST",
     "status": "ok",
     "bars": 1266
+  },
+  {
+    "slug": "demant",
+    "ticker": "DEMANT.CO",
+    "status": "ok",
+    "bars": 1261
   },
   {
     "slug": "dfds",
@@ -540,38 +540,38 @@
     "bars": 1266
   },
   {
+    "slug": "dynavox-group",
+    "ticker": "DYVOX.ST",
+    "status": "ok",
+    "bars": 1251
+  },
+  {
     "slug": "dustin-group",
     "ticker": "DUST.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "dynavox-group",
-    "ticker": "DYVOX.ST",
-    "status": "ok",
-    "bars": 1248
-  },
-  {
     "slug": "easor-oyj",
     "ticker": "EASOR.HE",
     "status": "ok",
-    "bars": 189
+    "bars": 192
   },
   {
     "slug": "eik-fasteignafelag",
     "ticker": "EIK.IC",
     "status": "ok",
-    "bars": 1253
-  },
-  {
-    "slug": "egetis-therapeutics",
-    "ticker": "EGTX.ST",
-    "status": "ok",
-    "bars": 1266
+    "bars": 1252
   },
   {
     "slug": "eastnine",
     "ticker": "EAST.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "egetis-therapeutics",
+    "ticker": "EGTX.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -582,26 +582,26 @@
     "bars": 1253
   },
   {
-    "slug": "electrolux-b",
-    "ticker": "ELUX-B.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "elanders-b",
     "ticker": "ELAN-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "electrolux-professional-b",
-    "ticker": "EPRO-B.ST",
+    "slug": "electrolux-b",
+    "ticker": "ELUX-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
     "slug": "elekta-b",
     "ticker": "EKTA-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "electrolux-professional-b",
+    "ticker": "EPRO-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -627,7 +627,7 @@
     "slug": "endomines-finland-oyj",
     "ticker": "PAMPALO.HE",
     "status": "ok",
-    "bars": 989
+    "bars": 992
   },
   {
     "slug": "enea",
@@ -642,16 +642,16 @@
     "bars": 1266
   },
   {
-    "slug": "engcon-b",
-    "ticker": "ENGCON-B.ST",
-    "status": "ok",
-    "bars": 1119
-  },
-  {
     "slug": "enity-holding",
     "ticker": "ENITY.ST",
     "status": "ok",
-    "bars": 368
+    "bars": 371
+  },
+  {
+    "slug": "engcon-b",
+    "ticker": "ENGCON-B.ST",
+    "status": "ok",
+    "bars": 1122
   },
   {
     "slug": "eolus-b",
@@ -669,7 +669,7 @@
     "slug": "eql-pharma",
     "ticker": "EQL.ST",
     "status": "ok",
-    "bars": 603
+    "bars": 606
   },
   {
     "slug": "ework-group",
@@ -681,17 +681,11 @@
     "slug": "f-secure-oyj",
     "ticker": "FSECURE.HE",
     "status": "ok",
-    "bars": 1110
+    "bars": 1113
   },
   {
     "slug": "fabege",
     "ticker": "FABG.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
-    "slug": "fasadgruppen-group",
-    "ticker": "FG.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -702,10 +696,10 @@
     "bars": 1266
   },
   {
-    "slug": "fastighetsbolaget-emilshus-b",
-    "ticker": "EMIL-B.ST",
+    "slug": "fasadgruppen-group",
+    "ticker": "FG.ST",
     "status": "ok",
-    "bars": 1123
+    "bars": 1266
   },
   {
     "slug": "fastpartner-a",
@@ -714,14 +708,20 @@
     "bars": 1266
   },
   {
-    "slug": "ferronordic",
-    "ticker": "FNM.ST",
+    "slug": "fastighetsbolaget-emilshus-b",
+    "ticker": "EMIL-B.ST",
     "status": "ok",
-    "bars": 1266
+    "bars": 1126
   },
   {
     "slug": "fenix-outdoor-international-b",
     "ticker": "FOI-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "ferronordic",
+    "ticker": "FNM.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -742,10 +742,10 @@
     "bars": 1266
   },
   {
-    "slug": "flerie",
-    "ticker": "FLERIE.ST",
+    "slug": "flsmidth-co",
+    "ticker": "FLS.CO",
     "status": "ok",
-    "bars": 1266
+    "bars": 1261
   },
   {
     "slug": "fiskars-oyj-abp",
@@ -754,10 +754,10 @@
     "bars": 1266
   },
   {
-    "slug": "flsmidth-co",
-    "ticker": "FLS.CO",
+    "slug": "flerie",
+    "ticker": "FLERIE.ST",
     "status": "ok",
-    "bars": 1261
+    "bars": 1266
   },
   {
     "slug": "f-roya-banki",
@@ -765,14 +765,14 @@
     "status": "no_history"
   },
   {
-    "slug": "gentoo-media",
-    "ticker": "G2M.ST",
+    "slug": "g5-entertainment",
+    "ticker": "G5EN.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "g5-entertainment",
-    "ticker": "G5EN.ST",
+    "slug": "gentoo-media",
+    "ticker": "G2M.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -789,16 +789,16 @@
     "bars": 1266
   },
   {
-    "slug": "grk-infra-oyj",
-    "ticker": "GRK.HE",
-    "status": "ok",
-    "bars": 416
-  },
-  {
     "slug": "green-landscaping-group",
     "ticker": "GREEN.ST",
     "status": "ok",
     "bars": 1266
+  },
+  {
+    "slug": "grk-infra-oyj",
+    "ticker": "GRK.HE",
+    "status": "ok",
+    "bars": 419
   },
   {
     "slug": "gruvaktiebolaget-viscaria",
@@ -816,7 +816,7 @@
     "slug": "gubra",
     "ticker": "GUBRA.CO",
     "status": "ok",
-    "bars": 910
+    "bars": 913
   },
   {
     "slug": "h-h-international",
@@ -828,23 +828,23 @@
     "slug": "hacksaw",
     "ticker": "HACK.ST",
     "status": "ok",
-    "bars": 361
+    "bars": 364
   },
   {
     "slug": "h-lundbeck-b",
     "ticker": "HLUN-B.CO",
     "status": "ok",
-    "bars": 1121
-  },
-  {
-    "slug": "hampi-jan",
-    "ticker": "HAMP.IC",
-    "status": "ok",
-    "bars": 1253
+    "bars": 1124
   },
   {
     "slug": "hagar",
     "ticker": "HAGA.IC",
+    "status": "ok",
+    "bars": 1253
+  },
+  {
+    "slug": "hampi-jan",
+    "ticker": "HAMP.IC",
     "status": "ok",
     "bars": 1253
   },
@@ -891,20 +891,26 @@
     "bars": 1266
   },
   {
-    "slug": "hexatronic-group",
-    "ticker": "HTRO.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "hexpol-b",
     "ticker": "HPOL-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
+    "slug": "hexatronic-group",
+    "ticker": "HTRO.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
     "slug": "hiab-oyj",
     "ticker": "HIAB.HE",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "hms-networks",
+    "ticker": "HMS.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -921,12 +927,6 @@
     "bars": 1266
   },
   {
-    "slug": "hms-networks",
-    "ticker": "HMS.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "huhtamaki-oyj",
     "ticker": "HUH1V.HE",
     "status": "ok",
@@ -939,16 +939,16 @@
     "bars": 1
   },
   {
-    "slug": "huscompagniet",
-    "ticker": "HUSCO.CO",
-    "status": "ok",
-    "bars": 1261
-  },
-  {
     "slug": "humble-group",
     "ticker": "HUMBLE.ST",
     "status": "ok",
     "bars": 1266
+  },
+  {
+    "slug": "huscompagniet",
+    "ticker": "HUSCO.CO",
+    "status": "ok",
+    "bars": 1261
   },
   {
     "slug": "icelandair-group",
@@ -963,14 +963,14 @@
     "bars": 1266
   },
   {
-    "slug": "incap-oyj",
-    "ticker": "ICP1V.HE",
+    "slug": "immunovia",
+    "ticker": "IMMNOV.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "immunovia",
-    "ticker": "IMMNOV.ST",
+    "slug": "incap-oyj",
+    "ticker": "ICP1V.HE",
     "status": "ok",
     "bars": 1266
   },
@@ -987,16 +987,16 @@
     "bars": 1266
   },
   {
+    "slug": "intea-fastigheter-b",
+    "ticker": "INTEA-B.ST",
+    "status": "ok",
+    "bars": 491
+  },
+  {
     "slug": "international-petroleum-corp",
     "ticker": "IPCO.ST",
     "status": "ok",
     "bars": 1266
-  },
-  {
-    "slug": "intea-fastigheter-b",
-    "ticker": "INTEA-B.ST",
-    "status": "ok",
-    "bars": 488
   },
   {
     "slug": "intrum",
@@ -1038,7 +1038,7 @@
     "slug": "jbt-marel-corp",
     "ticker": "JBTM.IC",
     "status": "ok",
-    "bars": 459
+    "bars": 462
   },
   {
     "slug": "jeudan",
@@ -1053,16 +1053,16 @@
     "bars": 1266
   },
   {
-    "slug": "john-mattson-fastighetsforet",
-    "ticker": "AR5.SG",
-    "status": "ok",
-    "bars": 749
-  },
-  {
     "slug": "jyske-bank",
     "ticker": "JYSK.CO",
     "status": "ok",
     "bars": 1261
+  },
+  {
+    "slug": "john-mattson-fastighetsforet",
+    "ticker": "AR5.SG",
+    "status": "ok",
+    "bars": 752
   },
   {
     "slug": "kaldalon",
@@ -1080,7 +1080,7 @@
     "slug": "kalmar-oyj-b",
     "ticker": "KALMAR.HE",
     "status": "ok",
-    "bars": 606
+    "bars": 609
   },
   {
     "slug": "kamux-oyj",
@@ -1092,7 +1092,7 @@
     "slug": "karnell-group-b",
     "ticker": "KARNEL-B.ST",
     "status": "ok",
-    "bars": 671
+    "bars": 674
   },
   {
     "slug": "karnov-group",
@@ -1101,16 +1101,16 @@
     "bars": 1266
   },
   {
-    "slug": "kempower-oyj",
-    "ticker": "KEMPOWR.HE",
-    "status": "ok",
-    "bars": 1246
-  },
-  {
     "slug": "kemira-oyj",
     "ticker": "KEMIRA.HE",
     "status": "ok",
     "bars": 1266
+  },
+  {
+    "slug": "kempower-oyj",
+    "ticker": "KEMPOWR.HE",
+    "status": "ok",
+    "bars": 1249
   },
   {
     "slug": "klarabo-sverige-b",
@@ -1144,7 +1144,7 @@
     "slug": "lassila-tikanoja",
     "ticker": "LASTIK.HE",
     "status": "ok",
-    "bars": 229
+    "bars": 232
   },
   {
     "slug": "latour-b",
@@ -1180,17 +1180,17 @@
     "slug": "logistea-b",
     "ticker": "LOGI-B.ST",
     "status": "ok",
-    "bars": 1261
-  },
-  {
-    "slug": "lumo-kodit-oyj",
-    "ticker": "LUMO.HE",
-    "status": "ok",
-    "bars": 1266
+    "bars": 1264
   },
   {
     "slug": "lundbergforetagen-b",
     "ticker": "LUND-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "lumo-kodit-oyj",
+    "ticker": "LUMO.HE",
     "status": "ok",
     "bars": 1266
   },
@@ -1207,22 +1207,22 @@
     "bars": 1266
   },
   {
-    "slug": "maha-capital",
-    "ticker": "7M7.HM",
-    "status": "ok",
-    "bars": 219
-  },
-  {
     "slug": "luotea-plc",
     "ticker": "LUOTEA.HE",
     "status": "ok",
     "bars": 1266
   },
   {
+    "slug": "maha-capital",
+    "ticker": "7M7.HM",
+    "status": "ok",
+    "bars": 222
+  },
+  {
     "slug": "mandatum",
     "ticker": "MANTA.HE",
     "status": "ok",
-    "bars": 792
+    "bars": 795
   },
   {
     "slug": "marimekko-oyj",
@@ -1237,26 +1237,26 @@
     "bars": 1261
   },
   {
-    "slug": "medcap",
-    "ticker": "MCAP.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "medicover-b",
     "ticker": "MCOV-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "meren-energy",
-    "ticker": "MER.ST",
+    "slug": "medcap",
+    "ticker": "MCAP.ST",
     "status": "ok",
     "bars": 1266
   },
   {
     "slug": "meko",
     "ticker": "MEKO.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "meren-energy",
+    "ticker": "MER.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1288,7 +1288,7 @@
     "slug": "momentum-group-b",
     "ticker": "MMGR-B.ST",
     "status": "ok",
-    "bars": 1171
+    "bars": 1174
   },
   {
     "slug": "modern-times-group-b",
@@ -1321,14 +1321,14 @@
     "bars": 1266
   },
   {
-    "slug": "ncc-b",
-    "ticker": "NCC-B.ST",
+    "slug": "ncab-group",
+    "ticker": "NCAB.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "ncab-group",
-    "ticker": "NCAB.ST",
+    "slug": "ncc-b",
+    "ticker": "NCC-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1348,7 +1348,7 @@
     "slug": "neobo-fastigheter",
     "ticker": "NEOBO.ST",
     "status": "ok",
-    "bars": 951
+    "bars": 954
   },
   {
     "slug": "net-insight-b",
@@ -1375,22 +1375,22 @@
     "bars": 1266
   },
   {
-    "slug": "nilorngruppen-b",
-    "ticker": "NIL-B.ST",
-    "status": "ok",
-    "bars": 1
-  },
-  {
     "slug": "new-wave-b",
     "ticker": "NEWA-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
+    "slug": "nilorngruppen-b",
+    "ticker": "NIL-B.ST",
+    "status": "ok",
+    "bars": 1
+  },
+  {
     "slug": "nivika-fastigheter-b",
     "ticker": "NIVI-B.ST",
     "status": "ok",
-    "bars": 1252
+    "bars": 1255
   },
   {
     "slug": "nnit",
@@ -1402,7 +1402,7 @@
     "slug": "noba-bank-group",
     "ticker": "NOBA.ST",
     "status": "ok",
-    "bars": 294
+    "bars": 297
   },
   {
     "slug": "nobia",
@@ -1411,14 +1411,14 @@
     "bars": 1266
   },
   {
-    "slug": "nokian-renkaat-oyj",
-    "ticker": "TYRES.HE",
+    "slug": "nolato-b",
+    "ticker": "NOLA-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "nolato-b",
-    "ticker": "NOLA-B.ST",
+    "slug": "nokian-renkaat-oyj",
+    "ticker": "TYRES.HE",
     "status": "ok",
     "bars": 1266
   },
@@ -1432,13 +1432,7 @@
     "slug": "norion-bank",
     "ticker": "NORION.ST",
     "status": "ok",
-    "bars": 1079
-  },
-  {
-    "slug": "north-media",
-    "ticker": "NORTHM.CO",
-    "status": "ok",
-    "bars": 1261
+    "bars": 1082
   },
   {
     "slug": "note",
@@ -1450,7 +1444,13 @@
     "slug": "nova-klubburinn",
     "ticker": "NOVA.IC",
     "status": "ok",
-    "bars": 1105
+    "bars": 1107
+  },
+  {
+    "slug": "north-media",
+    "ticker": "NORTHM.CO",
+    "status": "ok",
+    "bars": 1261
   },
   {
     "slug": "np3-fastigheter",
@@ -1459,16 +1459,16 @@
     "bars": 1266
   },
   {
-    "slug": "oculis-holding",
-    "ticker": "OCS.IC",
-    "status": "ok",
-    "bars": 629
-  },
-  {
     "slug": "ntg-nordic-transport-group",
     "ticker": "NTG.CO",
     "status": "ok",
     "bars": 1261
+  },
+  {
+    "slug": "oculis-holding",
+    "ticker": "OCS.IC",
+    "status": "ok",
+    "bars": 632
   },
   {
     "slug": "oem-international-b",
@@ -1477,14 +1477,14 @@
     "bars": 1266
   },
   {
-    "slug": "olvi-oyj-a",
-    "ticker": "OLVAS.HE",
+    "slug": "oma-saastopankki-oyj",
+    "ticker": "OMASP.HE",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "oma-saastopankki-oyj",
-    "ticker": "OMASP.HE",
+    "slug": "olvi-oyj-a",
+    "ticker": "OLVAS.HE",
     "status": "ok",
     "bars": 1266
   },
@@ -1537,16 +1537,16 @@
     "bars": 1266
   },
   {
-    "slug": "pierce-group",
-    "ticker": "PIERCE.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "per-aarsleff-holding-b",
     "ticker": "PAAL-B.CO",
     "status": "ok",
     "bars": 1261
+  },
+  {
+    "slug": "pierce-group",
+    "ticker": "PIERCE.ST",
+    "status": "ok",
+    "bars": 1266
   },
   {
     "slug": "pihlajalinna-oyj",
@@ -1561,16 +1561,16 @@
     "bars": 1266
   },
   {
-    "slug": "posti-group",
-    "ticker": "POSTI.HE",
-    "status": "ok",
-    "bars": 284
-  },
-  {
     "slug": "ponsse-oyj-1",
     "ticker": "PON1V.HE",
     "status": "ok",
     "bars": 1266
+  },
+  {
+    "slug": "posti-group",
+    "ticker": "POSTI.HE",
+    "status": "ok",
+    "bars": 287
   },
   {
     "slug": "powercell-sweden",
@@ -1585,14 +1585,14 @@
     "bars": 1266
   },
   {
-    "slug": "pricer-b",
-    "ticker": "PRIC-B.ST",
+    "slug": "prevas-b",
+    "ticker": "PREV-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "prevas-b",
-    "ticker": "PREV-B.ST",
+    "slug": "pricer-b",
+    "ticker": "PRIC-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1600,13 +1600,7 @@
     "slug": "prisma-properties",
     "ticker": "PRISMA.ST",
     "status": "ok",
-    "bars": 614
-  },
-  {
-    "slug": "proact-it-group",
-    "ticker": "PACT.ST",
-    "status": "ok",
-    "bars": 1266
+    "bars": 617
   },
   {
     "slug": "puuilo-oyj",
@@ -1617,6 +1611,12 @@
   {
     "slug": "q-linea",
     "ticker": "QLINEA.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "proact-it-group",
+    "ticker": "PACT.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1639,20 +1639,14 @@
     "bars": 1266
   },
   {
-    "slug": "raysearch-laboratories-b",
-    "ticker": "RAY-B.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "reitir-fasteignafelag",
     "ticker": "REITIR.IC",
     "status": "ok",
     "bars": 1253
   },
   {
-    "slug": "relais-group-oyj",
-    "ticker": "RELAIS.HE",
+    "slug": "raysearch-laboratories-b",
+    "ticker": "RAY-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1663,14 +1657,20 @@
     "bars": 1266
   },
   {
-    "slug": "revenio-group-oyj",
-    "ticker": "REG1V.HE",
+    "slug": "relais-group-oyj",
+    "ticker": "RELAIS.HE",
     "status": "ok",
     "bars": 1266
   },
   {
     "slug": "remedy-entertainment-oyj",
     "ticker": "REMEDY.HE",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "revenio-group-oyj",
+    "ticker": "REG1V.HE",
     "status": "ok",
     "bars": 1266
   },
@@ -1684,23 +1684,23 @@
     "slug": "rusta",
     "ticker": "RUSTA.ST",
     "status": "ok",
-    "bars": 779
+    "bars": 782
   },
   {
     "slug": "roko-b",
     "ticker": "ROKO-B.ST",
     "status": "ok",
-    "bars": 431
-  },
-  {
-    "slug": "rvrc-holding",
-    "ticker": "RVRC.ST",
-    "status": "ok",
-    "bars": 1266
+    "bars": 434
   },
   {
     "slug": "samhallsbyggnadsbo-i-norden-b",
     "ticker": "SBB-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "rvrc-holding",
+    "ticker": "RVRC.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1729,16 +1729,16 @@
     "bars": 1266
   },
   {
-    "slug": "scandinavian-tobacco-group",
-    "ticker": "STG.CO",
-    "status": "ok",
-    "bars": 1261
-  },
-  {
     "slug": "scanfil-oyj",
     "ticker": "SCANFL.HE",
     "status": "ok",
     "bars": 1266
+  },
+  {
+    "slug": "scandinavian-tobacco-group",
+    "ticker": "STG.CO",
+    "status": "ok",
+    "bars": 1261
   },
   {
     "slug": "schouw-co",
@@ -1753,14 +1753,14 @@
     "bars": 1266
   },
   {
-    "slug": "sectra-b",
-    "ticker": "SECT-B.ST",
+    "slug": "sedana-medical",
+    "ticker": "SEDANA.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "sedana-medical",
-    "ticker": "SEDANA.ST",
+    "slug": "sectra-b",
+    "ticker": "SECT-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1804,7 +1804,7 @@
     "slug": "skagi",
     "ticker": "SKAGI.IC",
     "status": "ok",
-    "bars": 616
+    "bars": 618
   },
   {
     "slug": "skjern-bank",
@@ -1825,16 +1825,16 @@
     "bars": 1266
   },
   {
-    "slug": "solid-forsakringsaktiebolag",
-    "ticker": "SFAB.ST",
-    "status": "ok",
-    "bars": 1254
-  },
-  {
     "slug": "solar-b",
     "ticker": "SOLAR-B.CO",
     "status": "ok",
     "bars": 1261
+  },
+  {
+    "slug": "solid-forsakringsaktiebolag",
+    "ticker": "SFAB.ST",
+    "status": "ok",
+    "bars": 1257
   },
   {
     "slug": "sp-group",
@@ -1855,14 +1855,14 @@
     "bars": 1266
   },
   {
-    "slug": "stillfront-group",
-    "ticker": "SF.ST",
+    "slug": "stenhus-fastigheter-i-norden",
+    "ticker": "SFAST.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "stenhus-fastigheter-i-norden",
-    "ticker": "SFAST.ST",
+    "slug": "stillfront-group",
+    "ticker": "SF.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1873,26 +1873,26 @@
     "bars": 1266
   },
   {
-    "slug": "sveafastigheter",
-    "ticker": "SVEAF-B.ST",
-    "status": "ok",
-    "bars": 527
-  },
-  {
     "slug": "storskogen-group-b",
     "ticker": "STOR-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "svedbergs-group-b",
-    "ticker": "SVED-B.ST",
+    "slug": "sveafastigheter",
+    "ticker": "SVEAF-B.ST",
     "status": "ok",
-    "bars": 1266
+    "bars": 530
   },
   {
     "slug": "sweco-b",
     "ticker": "SWEC-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "svedbergs-group-b",
+    "ticker": "SVED-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -1906,7 +1906,7 @@
     "slug": "swedish-logistic-property-b",
     "ticker": "SLP-B.ST",
     "status": "ok",
-    "bars": 1177
+    "bars": 1180
   },
   {
     "slug": "synsam",
@@ -1921,22 +1921,22 @@
     "bars": 1266
   },
   {
-    "slug": "siminn",
-    "ticker": "SIMINN.IC",
-    "status": "ok",
-    "bars": 94
-  },
-  {
     "slug": "sildarvinnslan",
     "ticker": "SVN.IC",
     "status": "ok",
     "bars": 1254
   },
   {
+    "slug": "siminn",
+    "ticker": "SIMINN.IC",
+    "status": "ok",
+    "bars": 96
+  },
+  {
     "slug": "syn",
     "ticker": "SYN.IC",
     "status": "ok",
-    "bars": 1256
+    "bars": 1255
   },
   {
     "slug": "taaleri-oyj",
@@ -1963,14 +1963,14 @@
     "bars": 1266
   },
   {
-    "slug": "tobii",
-    "ticker": "TOBII.ST",
+    "slug": "tieto-oyj",
+    "ticker": "TIETO.HE",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "tieto-oyj",
-    "ticker": "TIETO.HE",
+    "slug": "tobii",
+    "ticker": "TOBII.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -2017,26 +2017,14 @@
     "bars": 1266
   },
   {
-    "slug": "truecaller-b",
-    "ticker": "TRUE-B.ST",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
     "slug": "uie-plc",
     "ticker": "UIE.CO",
     "status": "ok",
     "bars": 1261
   },
   {
-    "slug": "vaisala-oyj-a",
-    "ticker": "VAIAS.HE",
-    "status": "ok",
-    "bars": 1266
-  },
-  {
-    "slug": "vbg-group-b",
-    "ticker": "VBG-B.ST",
+    "slug": "truecaller-b",
+    "ticker": "TRUE-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -2045,20 +2033,32 @@
     "status": "no_ticker"
   },
   {
+    "slug": "vbg-group-b",
+    "ticker": "VBG-B.ST",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
+    "slug": "vaisala-oyj-a",
+    "ticker": "VAIAS.HE",
+    "status": "ok",
+    "bars": 1266
+  },
+  {
     "slug": "verkkokauppa-com-oyj",
     "ticker": "VERK.HE",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "viaplay-group-b",
-    "ticker": "VPLAY-B.ST",
+    "slug": "vicore-pharma-holding",
+    "ticker": "VICO.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "vicore-pharma-holding",
-    "ticker": "VICO.ST",
+    "slug": "viaplay-group-b",
+    "ticker": "VPLAY-B.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -2081,14 +2081,14 @@
     "bars": 1266
   },
   {
-    "slug": "volati",
-    "ticker": "VOLO.ST",
+    "slug": "vnv-global",
+    "ticker": "VNV.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "vnv-global",
-    "ticker": "VNV.ST",
+    "slug": "volati",
+    "ticker": "VOLO.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -2099,14 +2099,14 @@
     "bars": 1266
   },
   {
-    "slug": "wihlborgs-fastigheter",
-    "ticker": "WIHL.ST",
+    "slug": "volvo-car-b",
+    "ticker": "VOLCAR-B.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "volvo-car-b",
-    "ticker": "VOLCAR-B.ST",
+    "slug": "wihlborgs-fastigheter",
+    "ticker": "WIHL.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -2117,14 +2117,14 @@
     "bars": 1266
   },
   {
-    "slug": "xspray-pharma",
-    "ticker": "XSPRAY.ST",
+    "slug": "xvivo-perfusion",
+    "ticker": "XVIVO.ST",
     "status": "ok",
     "bars": 1266
   },
   {
-    "slug": "xvivo-perfusion",
-    "ticker": "XVIVO.ST",
+    "slug": "xspray-pharma",
+    "ticker": "XSPRAY.ST",
     "status": "ok",
     "bars": 1266
   },
@@ -2135,15 +2135,15 @@
     "bars": 1266
   },
   {
+    "slug": "isfelag",
+    "ticker": "ISFI.IC",
+    "status": "no_history"
+  },
+  {
     "slug": "yubico",
     "ticker": "YUBICO.ST",
     "status": "ok",
     "bars": 1266
-  },
-  {
-    "slug": "isfelag",
-    "ticker": "ISFI.IC",
-    "status": "no_history"
   },
   {
     "slug": "islandsbanki",
